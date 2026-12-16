@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="tr" data-type="place" data-radius="sharp" data-buttons="arrow" data-motion data-view="shop">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Karavanlar: KKTC Karavan</title>
+<meta name="description" content="Mağazadaki karavanlar: yatak sayısı, uzunluk, yıl ve fiyat. Beğendiğiniz karavan için talep bırakın.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../public/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f6f0eb">
+<meta name="site-kind" content="other"><meta name="page-type" content="place"><meta name="page-kind" content="place">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../public/assets/system.css">
+<link rel="stylesheet" href="../public/assets/ui/cards.css">
+<link rel="stylesheet" href="../public/assets/motion/motion.css">
+<link rel="stylesheet" href="../public/assets/layout/layout.css">
+<link rel="stylesheet" href="../public/site.css">
+<script src="../public/site.js"></script>
+</head>
+<body>
+<div class="topbar"><div class="wrap topbar__in"><span>Pazartesi – Cumartesi <span data-assumed>09:00 – 18:00</span></span><span>6 ilçeye teslimat</span><a href="/siparis-takip">Sipariş takibi</a></div></div>
+<header class="nav nav--split">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">İçeriğe geç</a>
+    <a class="nav__logo" href="/"><span class="mark" data-mark="arc" aria-hidden="true"></span>KKTC Karavan</a>
+    <nav class="nav__links" aria-label="Ana menü">
+      <div class="nav__item"><a class="nav__link" href="/karavanlar" aria-current="page">Karavanlar</a></div>
+      <div class="nav__item"><a class="nav__link" href="/parcalar">Parçalar</a></div>
+      <div class="nav__item"><a class="nav__link" href="/ziyaret">Ziyaret</a></div>
+      <div class="nav__item"><a class="nav__link" href="/iletisim">İletişim</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="nav__link nav__cart" href="/sepet">Sepet<span class="cart-count" data-cart-count hidden>0</span></a>
+      <a class="btn btn--primary" href="/karavanlar">Karavanları gör<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <div class="sr-only" role="status" aria-live="polite" data-live></div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menü"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="page-band band--list ground-brand" aria-labelledby="h1"><div class="wrap band__grid">
+    <div class="band__text"><ol class="crumbs" aria-label="Sayfa yolu"><li><a href="/">Ana sayfa</a></li><li aria-current="page">Karavanlar</li></ol><h1 id="h1">Karavanlar</h1><p class="band__lead">Fiyatlar sterlin. Karavanı yerinde görebilir, talep bırakırsanız mağaza sizi arar.</p><ul class="chips" aria-label="Özet"><li><span class="chip chip--count">3 karavan</span></li><li><a class="chip" href="/karavanlar?yatak=2">2 yataklı</a></li><li><a class="chip" href="/karavanlar?yatak=4">4 yataklı</a></li><li><a class="chip" href="/karavanlar?yatak=6">6 yataklı</a></li></ul></div><figure class="band__photo"><img data-slot="karavan-saha" src="../public/assets/img/kk-karavan-saha-4x3-960.webp" srcset="../public/assets/img/kk-karavan-saha-4x3-480.webp 480w, ../public/assets/img/kk-karavan-saha-4x3-960.webp 960w, ../public/assets/img/kk-karavan-saha-4x3-1440.webp 1440w, ../public/assets/img/kk-karavan-saha-4x3-1920.webp 1920w" sizes="(max-width: 1023px) 420px, 384px" width="1440" height="1080" alt="Deniz kıyısındaki çimde kapısı açık beyaz çekme karavan" fetchpriority="high" decoding="async" data-source="stand-in" data-subject="karavan-saha"></figure>
+  </div></section>
+  <section class="content">
+    <div class="wrap">
+      <div class="layout"><div class="layout__main">
+      
+      <div class="filterbar">
+        <div class="filterbar__row">
+          
+          <form action="/karavanlar" method="get">
+            <div class="field field--sort"><label for="siralama">Sıralama</label>
+              <select id="siralama" name="siralama"><option value="yeni" selected>En yeni</option><option value="fiyat-artan">Fiyat, düşükten yükseğe</option><option value="fiyat-azalan">Fiyat, yüksekten düşüğe</option></select></div>
+            <button class="btn btn--secondary" type="submit">Sırala</button>
+          </form>
+        </div>
+        <p class="result-line" role="status">3 karavan</p>
+      </div>
+      <ul class="crows">
+        <li class="crow">
+          <a class="crow__media m-zoom" href="/karavanlar/2-yatakli-cekme-karavan" tabindex="-1" aria-hidden="true"><img data-slot="karavan-2" src="../public/assets/img/kk-karavan-2-960.webp" srcset="../public/assets/img/kk-karavan-2-480.webp 480w, ../public/assets/img/kk-karavan-2-960.webp 960w, ../public/assets/img/kk-karavan-2-1440.webp 1440w, ../public/assets/img/kk-karavan-2-1920.webp 1920w" sizes="(max-width: 639px) 100vw, 240px" width="1440" height="960" alt="" loading="lazy" decoding="async" data-source="stand-in" data-subject="karavan-2"></a>
+          <div class="crow__body">
+            <h2 class="crow__name"><a href="/karavanlar/2-yatakli-cekme-karavan">2 yataklı çekme karavan</a></h2>
+            <dl class="crow__facts"><div><dt>Yatak</dt><dd>2</dd></div><div><dt>Uzunluk</dt><dd>4,2 m</dd></div><div><dt>Yıl</dt><dd>2017</dd></div></dl>
+            <p>Küçük çekici araçlarla uyumlu, iki kişilik çekme karavan.</p>
+          </div>
+          <div class="crow__side"><p class="crow__price" data-assumed>£6.950</p><a class="btn btn--secondary" href="/karavanlar/2-yatakli-cekme-karavan">Bu karavanı incele</a></div>
+        </li>
+        <li class="crow">
+          <a class="crow__media m-zoom" href="/karavanlar/4-yatakli-cekme-karavan" tabindex="-1" aria-hidden="true"><img data-slot="karavan-4" src="../public/assets/img/kk-karavan-4-960.webp" srcset="../public/assets/img/kk-karavan-4-480.webp 480w, ../public/assets/img/kk-karavan-4-960.webp 960w, ../public/assets/img/kk-karavan-4-1440.webp 1440w, ../public/assets/img/kk-karavan-4-1920.webp 1920w" sizes="(max-width: 639px) 100vw, 240px" width="1440" height="1032" alt="" loading="lazy" decoding="async" data-source="stand-in" data-subject="karavan-4"></a>
+          <div class="crow__body">
+            <h2 class="crow__name"><a href="/karavanlar/4-yatakli-cekme-karavan">4 yataklı çekme karavan</a></h2>
+            <dl class="crow__facts"><div><dt>Yatak</dt><dd>4</dd></div><div><dt>Uzunluk</dt><dd>5,4 m</dd></div><div><dt>Yıl</dt><dd>2019</dd></div></dl>
+            <p>Dört kişilik yatak düzenine sahip aile boyu çekme karavan.</p>
+          </div>
+          <div class="crow__side"><p class="crow__price" data-assumed>£9.850</p><a class="btn btn--secondary" href="/karavanlar/4-yatakli-cekme-karavan">Bu karavanı incele</a></div>
+        </li>
+        <li class="crow">
+          <a class="crow__media m-zoom" href="/karavanlar/6-yatakli-cekme-karavan" tabindex="-1" aria-hidden="true"><img data-slot="karavan-6" src="../public/assets/img/kk-karavan-6-960.webp" srcset="../public/assets/img/kk-karavan-6-480.webp 480w, ../public/assets/img/kk-karavan-6-960.webp 960w, ../public/assets/img/kk-karavan-6-1440.webp 1440w, ../public/assets/img/kk-karavan-6-1920.webp 1920w" sizes="(max-width: 639px) 100vw, 240px" width="1440" height="1080" alt="" loading="lazy" decoding="async" data-source="stand-in" data-subject="karavan-6"></a>
+          <div class="crow__body">
+            <h2 class="crow__name"><a href="/karavanlar/6-yatakli-cekme-karavan">6 yataklı çekme karavan</a></h2>
+            <dl class="crow__facts"><div><dt>Yatak</dt><dd>6</dd></div><div><dt>Uzunluk</dt><dd>6,8 m</dd></div><div><dt>Yıl</dt><dd>2021</dd></div></dl>
+            <p>Altı kişilik yatak düzenine sahip geniş çekme karavan.</p>
+          </div>
+          <div class="crow__side"><p class="crow__price" data-assumed>£14.500</p><a class="btn btn--secondary" href="/karavanlar/6-yatakli-cekme-karavan">Bu karavanı incele</a></div>
+        </li>
+      </ul></div><aside class="layout__side" aria-label="Yan menü"><nav class="sidecard" aria-label="Karavanlar"><h2>Karavanlar</h2><ul class="sidelist"><li><a href="/karavanlar/2-yatakli-cekme-karavan">2 yataklı<span>£6.950</span></a></li><li><a href="/karavanlar/4-yatakli-cekme-karavan">4 yataklı<span>£9.850</span></a></li><li><a href="/karavanlar/6-yatakli-cekme-karavan">6 yataklı<span>£14.500</span></a></li></ul></nav><div class="sidecard sidecard--help"><h2>Teslim ve ödeme</h2><p>6 ilçeye teslimat: Lefkoşa, Girne, Gazimağusa, Güzelyurt, İskele, Lefke. Ödeme: havale, kapıda ya da mağazada.</p><a class="link" href="/ziyaret">Ziyaret bilgileri</a></div></aside></div>
+    </div>
+  </section>
+  <!-- sonuç yoksa (örnek: ?yatak=8 için): yalnız bu blok gösterilir, yukarıdaki liste yerine -->
+  <section aria-labelledby="empty-h" data-variant="empty-result">
+    <div class="wrap">
+      <div class="empty">
+        <h2 id="empty-h">Bu filtreyle karavan yok</h2>
+        <p>Yatak sayısını değiştirin ya da bütün karavanlara dönün.</p>
+        <a class="btn btn--secondary" href="/karavanlar">Hepsini göster</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer closing" id="contact">
+  <div class="wrap">
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="/"><span class="mark" data-mark="arc" aria-hidden="true"></span>KKTC Karavan</a>
+          <p class="footer__lede">Karavan ve karavan parçaları, Kuzey Kıbrıs'ta.</p>
+        </div>
+        <div class="span-2 footer__col"><h3>Alışveriş</h3><ul><li><a href="/karavanlar">Karavanlar</a></li><li><a href="/parcalar">Parçalar</a></li><li><a href="/sepet">Sepet</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Sipariş</h3><ul><li><a href="/siparis-takip">Sipariş takibi</a></li><li><a href="/kosullar">Teslimat ve ödeme</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Mağaza</h3><ul><li><a href="/ziyaret">Ziyaret</a></li><li><a href="/iletisim">İletişim</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Yasal</h3><ul><li><a href="/gizlilik">Gizlilik</a></li><li><a href="/kosullar">Koşullar</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 KKTC Karavan</span>
+        <a class="credits" href="/foto-kaynaklari">Fotoğraflar: Pexels</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<nav class="actionbar" aria-label="Hızlı eylemler"><a class="btn btn--primary" href="/karavanlar">Karavanları gör</a><a class="btn btn--secondary" href="/sepet">Sepet<span class="cart-count" data-cart-count hidden>0</span></a></nav>
+<script type="module" src="../public/assets/system.js"></script>
+<script type="module" src="../public/assets/motion/motion.js"></script>
+</body>
+</html>

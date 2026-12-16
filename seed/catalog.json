@@ -1,0 +1,442 @@
+{
+  "products": [
+    {
+      "kind": "caravan",
+      "category": "",
+      "sku": null,
+      "currency": "GBP",
+      "active": true,
+      "images": [
+        {
+          "src": "/assets/img/kk-karavan-2-960.webp",
+          "alt": "Yandan görünüm: gri ve beyaz, tek dingilli kompakt çekme karavan",
+          "width": 960,
+          "height": 640,
+          "widths": [
+            480,
+            960,
+            1440,
+            1920
+          ]
+        },
+        {
+          "src": "/assets/img/kk-ic-yatak-960.webp",
+          "alt": "Karavan içinde pencere önünde yatak ve açık renk perdeler",
+          "width": 960,
+          "height": 1440,
+          "widths": [
+            480,
+            960
+          ]
+        }
+      ],
+      "demo": true,
+      "slug": "2-yatakli-cekme-karavan",
+      "name": "2 yataklı çekme karavan",
+      "summary": "Küçük çekici araçlarla uyumlu, iki kişilik çekme karavan.",
+      "description": "İki kişilik yatak düzeni, mutfak köşesi ve ince yapılı gövdesiyle hafif bir çekme karavan. Ayrıntılar ve görmek için randevu almak üzere talep bırakın.",
+      "price_minor": 695000,
+      "stock": 1,
+      "specs": {
+        "yatak": 2,
+        "uzunluk_m": 4.2,
+        "genislik_m": 2,
+        "yil": 2017,
+        "bos_agirlik_kg": 750
+      }
+    },
+    {
+      "kind": "caravan",
+      "category": "",
+      "sku": null,
+      "currency": "GBP",
+      "active": true,
+      "images": [
+        {
+          "src": "/assets/img/kk-karavan-4-960.webp",
+          "alt": "Yandan görünüm: beyaz, tek dingilli orta boy çekme karavan",
+          "width": 960,
+          "height": 688,
+          "widths": [
+            480,
+            960,
+            1440,
+            1920
+          ]
+        }
+      ],
+      "demo": true,
+      "slug": "4-yatakli-cekme-karavan",
+      "name": "4 yataklı çekme karavan",
+      "summary": "Dört kişilik yatak düzenine sahip aile boyu çekme karavan.",
+      "description": "Dört kişilik yatak düzeni, ayrı oturma alanı ve mutfak bölümüyle aile kullanımı için bir çekme karavan. Ayrıntılar ve görmek için randevu almak üzere talep bırakın.",
+      "price_minor": 985000,
+      "stock": 1,
+      "specs": {
+        "yatak": 4,
+        "uzunluk_m": 5.4,
+        "genislik_m": 2.3,
+        "yil": 2019,
+        "bos_agirlik_kg": 1050
+      }
+    },
+    {
+      "kind": "caravan",
+      "category": "",
+      "sku": null,
+      "currency": "GBP",
+      "active": true,
+      "images": [
+        {
+          "src": "/assets/img/kk-karavan-6-960.webp",
+          "alt": "Yandan görünüm: beyaz, uzun gövdeli çekme karavan; arkada mavi gökyüzü",
+          "width": 960,
+          "height": 720,
+          "widths": [
+            480,
+            960,
+            1440,
+            1920
+          ]
+        },
+        {
+          "src": "/assets/img/kk-ada-mutfak-960.webp",
+          "alt": "Karavan içinde pencere önünde masa ve karşılıklı oturma köşesi",
+          "width": 960,
+          "height": 640,
+          "widths": [
+            480,
+            960,
+            1440
+          ]
+        }
+      ],
+      "demo": true,
+      "slug": "6-yatakli-cekme-karavan",
+      "name": "6 yataklı çekme karavan",
+      "summary": "Altı kişilik yatak düzenine sahip geniş çekme karavan.",
+      "description": "Altı kişilik yatak düzeni ve geniş yaşam alanıyla kalabalık aileler için bir çekme karavan. Ayrıntılar ve görmek için randevu almak üzere talep bırakın.",
+      "price_minor": 1450000,
+      "stock": 1,
+      "specs": {
+        "yatak": 6,
+        "uzunluk_m": 6.8,
+        "genislik_m": 2.4,
+        "yil": 2021,
+        "bos_agirlik_kg": 1380
+      }
+    },
+    {
+      "kind": "part",
+      "category": "su-ve-tesisat",
+      "slug": "12-v-su-pompasi",
+      "name": "12 V karavan su pompası",
+      "summary": "Karavan su hattı için 12 V basınçlı su pompası.",
+      "description": "12 V ile çalışan, karavan su hattında basınç sağlayan pompa.",
+      "price_minor": 184000,
+      "stock": 14,
+      "specs": {
+        "Gerilim": "12 V"
+      },
+      "sku": "KK-0001",
+      "currency": "TRY",
+      "active": true,
+      "images": [],
+      "demo": true
+    },
+    {
+      "kind": "part",
+      "category": "su-ve-tesisat",
+      "slug": "su-bidonu-20-l",
+      "name": "Temiz su bidonu 20 L",
+      "summary": "Gıdaya uygun malzemeden 20 litrelik su bidonu.",
+      "description": "Temiz su taşımak ve saklamak için 20 litre hacimli bidon.",
+      "price_minor": 62000,
+      "stock": 25,
+      "specs": {
+        "Hacim": "20 L"
+      },
+      "sku": "KK-0002",
+      "currency": "TRY",
+      "active": true,
+      "images": [],
+      "demo": true
+    },
+    {
+      "kind": "part",
+      "category": "su-ve-tesisat",
+      "slug": "katlanir-karavan-musluk",
+      "name": "Katlanır karavan musluğu",
+      "summary": "Tezgâh üstü için katlanır musluk.",
+      "description": "Kullanılmadığı zaman yatırılarak yer kazandıran musluk.",
+      "price_minor": 48500,
+      "stock": 3,
+      "specs": {},
+      "sku": "KK-0003",
+      "currency": "TRY",
+      "active": true,
+      "images": [],
+      "demo": true
+    },
+    {
+      "kind": "part",
+      "category": "gaz",
+      "slug": "gaz-regulatoru-30-mbar",
+      "name": "Gaz regülatörü 30 mbar",
+      "summary": "Sabit çıkış basınçlı tüp regülatörü.",
+      "description": "Tüp ile cihaz arasında sabit 30 mbar çıkış basıncı sağlayan regülatör.",
+      "price_minor": 72500,
+      "stock": 18,
+      "specs": {
+        "Çıkış basıncı": "30 mbar"
+      },
+      "sku": "KK-0004",
+      "currency": "TRY",
+      "active": true,
+      "images": [],
+      "demo": true
+    },
+    {
+      "kind": "part",
+      "category": "gaz",
+      "slug": "gaz-hortumu-1-5-m",
+      "name": "Gaz hortumu 1,5 m",
+      "summary": "Regülatör bağlantısı için 1,5 m hortum.",
+      "description": "Tüp regülatörünü cihaza bağlamak için 1,5 metre uzunlukta hortum.",
+      "price_minor": 29500,
+      "stock": 30,
+      "specs": {
+        "Uzunluk": "1,5 m"
+      },
+      "sku": "KK-0005",
+      "currency": "TRY",
+      "active": true,
+      "images": [],
+      "demo": true
+    },
+    {
+      "kind": "part",
+      "category": "gaz",
+      "slug": "gaz-kacagi-alarmi-12-v",
+      "name": "Gaz kaçağı alarmı 12 V",
+      "summary": "12 V ile çalışan gaz algılama alarmı.",
+      "description": "Kapalı alanda gaz birikimini algılayıp sesli uyarı veren 12 V alarm.",
+      "price_minor": 139000,
+      "stock": 2,
+      "specs": {
+        "Gerilim": "12 V"
+      },
+      "sku": "KK-0006",
+      "currency": "TRY",
+      "active": true,
+      "images": [],
+      "demo": true
+    },
+    {
+      "kind": "part",
+      "category": "elektrik",
+      "slug": "cee-dis-priz-girisi-16-a",
+      "name": "Dış priz girişi (CEE 16 A)",
+      "summary": "Karavan gövdesine monte edilen 16 A dış priz girişi.",
+      "description": "Şebeke kablosunu karavana bağlamak için gövdeye monte edilen 16 A giriş.",
+      "price_minor": 96000,
+      "stock": 12,
+      "specs": {
+        "Akım": "16 A"
+      },
+      "sku": "KK-0007",
+      "currency": "TRY",
+      "active": true,
+      "images": [],
+      "demo": true
+    },
+    {
+      "kind": "part",
+      "category": "elektrik",
+      "slug": "uzatma-kablosu-25-m-cee",
+      "name": "Uzatma kablosu 25 m (CEE)",
+      "summary": "Kamp alanı bağlantısı için 25 m CEE uzatma kablosu.",
+      "description": "Kamp alanındaki elektrik direğinden karavana bağlanmak için 25 metre kablo.",
+      "price_minor": 215000,
+      "stock": 8,
+      "specs": {
+        "Uzunluk": "25 m"
+      },
+      "sku": "KK-0008",
+      "currency": "TRY",
+      "active": true,
+      "images": [],
+      "demo": true
+    },
+    {
+      "kind": "part",
+      "category": "elektrik",
+      "slug": "12-v-led-tavan-lambasi",
+      "name": "12 V LED tavan lambası",
+      "summary": "12 V ile çalışan LED tavan lambası.",
+      "description": "Düşük akım çeken, 12 V ile çalışan LED tavan aydınlatması.",
+      "price_minor": 54000,
+      "stock": 40,
+      "specs": {
+        "Gerilim": "12 V"
+      },
+      "sku": "KK-0009",
+      "currency": "TRY",
+      "active": true,
+      "images": [],
+      "demo": true
+    },
+    {
+      "kind": "part",
+      "category": "tente-ve-dis-donanim",
+      "slug": "cadir-civisi-seti",
+      "name": "Çadır çivisi seti",
+      "summary": "Tente ve çadır sabitlemek için çivi seti.",
+      "description": "Tente, çadır ve zemin örtüsünü sabitlemek için metal çivi seti.",
+      "price_minor": 31500,
+      "stock": 50,
+      "specs": {},
+      "sku": "KK-0010",
+      "currency": "TRY",
+      "active": true,
+      "images": [],
+      "demo": true
+    },
+    {
+      "kind": "part",
+      "category": "tente-ve-dis-donanim",
+      "slug": "katlanir-giris-basamagi",
+      "name": "Katlanır giriş basamağı",
+      "summary": "Karavan kapısı için katlanır basamak.",
+      "description": "Karavana giriş çıkışı kolaylaştıran katlanır basamak.",
+      "price_minor": 148000,
+      "stock": 6,
+      "specs": {},
+      "sku": "KK-0011",
+      "currency": "TRY",
+      "active": true,
+      "images": [],
+      "demo": true
+    },
+    {
+      "kind": "part",
+      "category": "tente-ve-dis-donanim",
+      "slug": "dis-mekan-paspasi-2-5x3",
+      "name": "Dış mekân paspası 2,5 × 3 m",
+      "summary": "Tente altı için 2,5 × 3 m zemin paspası.",
+      "description": "Tente altında temiz bir zemin oluşturan 2,5 × 3 metre paspas.",
+      "price_minor": 169000,
+      "stock": 9,
+      "specs": {
+        "Ölçü": "2,5 × 3 m"
+      },
+      "sku": "KK-0012",
+      "currency": "TRY",
+      "active": true,
+      "images": [],
+      "demo": true
+    },
+    {
+      "kind": "part",
+      "category": "ceki-ve-sasi",
+      "slug": "ceki-kancasi-kilidi",
+      "name": "Çeki kancası kilidi",
+      "summary": "Çeki kancasını kilitleyen güvenlik kilidi.",
+      "description": "Karavan çeki kancasına takılan, çalınmaya karşı kilit.",
+      "price_minor": 112000,
+      "stock": 0,
+      "specs": {},
+      "sku": "KK-0013",
+      "currency": "TRY",
+      "active": true,
+      "images": [],
+      "demo": true
+    },
+    {
+      "kind": "part",
+      "category": "ceki-ve-sasi",
+      "slug": "karavan-destek-ayagi",
+      "name": "Karavan destek ayağı",
+      "summary": "Park halinde karavanı sabitleyen destek ayağı.",
+      "description": "Karavanı park halindeyken yatay ve sabit tutmaya yarayan ayarlanabilir ayak.",
+      "price_minor": 89000,
+      "stock": 10,
+      "specs": {},
+      "sku": "KK-0014",
+      "currency": "TRY",
+      "active": true,
+      "images": [],
+      "demo": true
+    },
+    {
+      "kind": "part",
+      "category": "ceki-ve-sasi",
+      "slug": "13-pin-kablo-soketi",
+      "name": "13 pin römork soketi",
+      "summary": "Çeki aracı bağlantısı için 13 pinli soket.",
+      "description": "Çeki aracı ile karavan arasındaki elektrik bağlantısı için 13 pinli soket.",
+      "price_minor": 45000,
+      "stock": 15,
+      "specs": {
+        "Pin": "13"
+      },
+      "sku": "KK-0015",
+      "currency": "TRY",
+      "active": true,
+      "images": [],
+      "demo": true
+    },
+    {
+      "kind": "part",
+      "category": "havalandirma-ve-iklim",
+      "slug": "tavan-havalandirma-kapagi-40x40",
+      "name": "Tavan havalandırma kapağı 40 × 40",
+      "summary": "Çatıya monte edilen 40 × 40 cm havalandırma kapağı.",
+      "description": "Karavan içi hava dolaşımı için çatıya monte edilen açılır kapak.",
+      "price_minor": 265000,
+      "stock": 5,
+      "specs": {
+        "Ölçü": "40 × 40 cm"
+      },
+      "sku": "KK-0016",
+      "currency": "TRY",
+      "active": true,
+      "images": [],
+      "demo": true
+    },
+    {
+      "kind": "part",
+      "category": "havalandirma-ve-iklim",
+      "slug": "kapi-sinekligi",
+      "name": "Kapı sinekliği",
+      "summary": "Karavan kapısı için sineklik perdesi.",
+      "description": "Kapı açıkken böceklerin girmesini engelleyen sineklik perdesi.",
+      "price_minor": 58000,
+      "stock": 22,
+      "specs": {},
+      "sku": "KK-0017",
+      "currency": "TRY",
+      "active": true,
+      "images": [],
+      "demo": true
+    },
+    {
+      "kind": "part",
+      "category": "havalandirma-ve-iklim",
+      "slug": "12-v-fan",
+      "name": "12 V fan",
+      "summary": "12 V ile çalışan küçük hava fanı.",
+      "description": "Karavan içinde hava dolaşımı sağlayan, 12 V ile çalışan fan.",
+      "price_minor": 76000,
+      "stock": 16,
+      "specs": {
+        "Gerilim": "12 V"
+      },
+      "sku": "KK-0018",
+      "currency": "TRY",
+      "active": true,
+      "images": [],
+      "demo": true
+    }
+  ]
+}

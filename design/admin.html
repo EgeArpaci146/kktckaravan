@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="tr" data-type="place" data-radius="sharp" data-buttons="arrow" data-motion data-view="admin">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yönetim: KKTC Karavan</title>
+<meta name="description" content="Yönetim paneli.">
+<meta name="robots" content="noindex, nofollow"><meta name="referrer" content="no-referrer">
+<link rel="icon" href="../public/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f6f0eb">
+<meta name="site-kind" content="other"><meta name="page-type" content="place"><meta name="page-kind" content="place">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../public/assets/system.css">
+<link rel="stylesheet" href="../public/assets/ui/cards.css">
+<link rel="stylesheet" href="../public/assets/motion/motion.css">
+<link rel="stylesheet" href="../public/assets/layout/layout.css">
+<link rel="stylesheet" href="../public/site.css">
+<script src="../public/site.js"></script>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">İçeriğe geç</a>
+    <a class="nav__logo" href="/yonetim/giris"><span class="mark" data-mark="arc" aria-hidden="true"></span>KKTC Karavan</a>
+  </div>
+</header>
+<main id="top">
+  <!-- 1) /yonetim/giris: yalnız giriş formu; hata iletisi tekdüze -->
+  <section aria-labelledby="h1">
+    <div class="wrap">
+      <div class="page-head"><h1 id="h1">Yönetim girişi</h1></div>
+      <form class="formbox admin-login" action="/yonetim/giris" method="post" data-lock novalidate>
+        <input type="hidden" name="_csrf" value="__CSRF__">
+        <div class="notice notice--error" role="alert"><span>Giriş yapılamadı</span><p>Kullanıcı adı ya da parola hatalı.</p></div>
+        <div class="field"><label for="username">Kullanıcı adı</label>
+  <input id="username" name="username" type="text" autocomplete="username" required maxlength="60">
+  </div>
+        <div class="field"><label for="password">Parola</label>
+  <input id="password" name="password" type="password" autocomplete="current-password" required maxlength="200">
+  </div>
+        <div class="form-actions"><button class="btn btn--primary" type="submit" data-busy="Giriliyor">Giriş yap</button></div>
+        <p class="form__status" role="status" data-form-status></p>
+      </form>
+    </div>
+  </section>
+</main>
+<hr>
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">İçeriğe geç</a>
+    <a class="nav__logo" href="/yonetim"><span class="mark" data-mark="arc" aria-hidden="true"></span>KKTC Karavan <span class="t-small muted">Yönetim</span></a>
+    <nav class="admin-nav" aria-label="Yönetim menüsü">
+      <a href="/yonetim">Özet</a>
+      <a href="/yonetim/siparisler" aria-current="page">Siparişler</a>
+      <a href="/yonetim/talepler">Talepler</a>
+      <a href="/yonetim/urunler">Ürünler</a>
+    </nav>
+    <form action="/yonetim/cikis" method="post"><input type="hidden" name="_csrf" value="__CSRF__"><button class="btn btn--secondary btn--sm" type="submit">Çıkış</button></form>
+  </div>
+</header>
+<main>
+  <!-- 2) /yonetim/siparisler -->
+  <section aria-labelledby="sip-h">
+    <div class="wrap">
+      <div class="page-head"><h1 id="sip-h">Siparişler</h1></div>
+      <div class="admin-kpis">
+        <div class="admin-kpi"><b>4</b><span>Yeni sipariş</span></div>
+        <div class="admin-kpi"><b>2</b><span>Yeni talep</span></div>
+        <div class="admin-kpi"><b>3</b><span>Düşük stoklu ürün</span></div>
+      </div>
+      <div class="table-wrap">
+        <table class="table">
+          <caption class="sr-only">Siparişler, en yenisi üstte</caption>
+          <thead><tr><th scope="col">Sipariş</th><th scope="col">Müşteri</th><th scope="col">Teslim</th><th scope="col" class="num">Tutar</th><th scope="col">Durum</th><th scope="col">Tarih</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Sipariş"><a class="rowlink" href="/yonetim/siparisler/18">KK-240618</a></td><td data-label="Müşteri">Ayşe Demir</td><td data-label="Teslim">Mağazadan</td><td class="num" data-label="Tutar">₺4.405</td><td data-label="Durum"><span class="status" data-s="hazirlaniyor">Hazırlanıyor</span></td><td data-label="Tarih">15.12.2026</td></tr>
+            <tr><td data-label="Sipariş"><a class="rowlink" href="/yonetim/siparisler/17">KK-240617</a></td><td data-label="Müşteri">Mehmet Kaya</td><td data-label="Teslim">Adrese, Girne</td><td class="num" data-label="Tutar">₺725</td><td data-label="Durum"><span class="status" data-s="yeni">Yeni</span></td><td data-label="Tarih">15.12.2026</td></tr>
+            <tr><td data-label="Sipariş"><a class="rowlink" href="/yonetim/siparisler/16">KK-240616</a></td><td data-label="Müşteri">Elif Arslan</td><td data-label="Teslim">Mağazadan</td><td class="num" data-label="Tutar">₺1.840</td><td data-label="Durum"><span class="status" data-s="teslim_edildi">Teslim edildi</span></td><td data-label="Tarih">14.12.2026</td></tr>
+            <tr><td data-label="Sipariş"><a class="rowlink" href="/yonetim/siparisler/15">KK-240615</a></td><td data-label="Müşteri">Can Yıldız</td><td data-label="Teslim">Adrese, Lefkoşa</td><td class="num" data-label="Tutar">₺2.650</td><td data-label="Durum"><span class="status" data-s="iptal">İptal</span></td><td data-label="Tarih">13.12.2026</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+<hr>
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">İçeriğe geç</a>
+    <a class="nav__logo" href="/yonetim"><span class="mark" data-mark="arc" aria-hidden="true"></span>KKTC Karavan <span class="t-small muted">Yönetim</span></a>
+    <nav class="admin-nav" aria-label="Yönetim menüsü">
+      <a href="/yonetim">Özet</a>
+      <a href="/yonetim/siparisler" aria-current="page">Siparişler</a>
+      <a href="/yonetim/talepler">Talepler</a>
+      <a href="/yonetim/urunler">Ürünler</a>
+    </nav>
+    <form action="/yonetim/cikis" method="post"><input type="hidden" name="_csrf" value="__CSRF__"><button class="btn btn--secondary btn--sm" type="submit">Çıkış</button></form>
+  </div>
+</header>
+<main>
+  <!-- 3) /yonetim/siparisler/:id -->
+  <section aria-labelledby="det-h">
+    <div class="wrap">
+      <div class="page-head">
+        <ol class="crumbs" aria-label="Sayfa yolu"><li><a href="/yonetim/siparisler">Siparişler</a></li><li aria-current="page">KK-240618</li></ol>
+        <h1 id="det-h">Sipariş KK-240618 <span class="status" data-s="hazirlaniyor">Hazırlanıyor</span></h1>
+      </div>
+      <div class="two-col">
+        <div class="main-col stack-6">
+          <dl class="dl-grid">
+            <dt>Müşteri</dt><dd>Ayşe Demir</dd>
+            <dt>Telefon</dt><dd>0533 123 45 67</dd>
+            <dt>Teslim</dt><dd>Mağazadan teslim</dd>
+            <dt>Ödeme</dt><dd>Havale / EFT</dd>
+            <dt>Not</dt><dd>Hafta içi akşam arayın.</dd>
+          </dl>
+          <ul class="orderlines"><li><span>Gaz regülatörü 30 mbar × 1<br><small>KK-0004</small></span><span>₺725</span></li><li><span>12 V karavan su pompası × 2<br><small>KK-0001</small></span><span>₺3.680</span></li><li><span><strong>Toplam</strong></span><span><strong>₺4.405</strong></span></li></ul>
+        </div>
+        <aside class="side-col" aria-labelledby="dur-h">
+          <form class="formbox" action="/yonetim/siparisler/18/durum" method="post" data-lock>
+            <input type="hidden" name="_csrf" value="__CSRF__">
+            <h2 id="dur-h" class="h-card">Durumu değiştir</h2>
+            <div class="field"><label for="status">Yeni durum</label>
+              <select id="status" name="status"><option value="teslim_edildi">Teslim edildi</option><option value="iptal">İptal (stok geri yüklenir)</option></select></div>
+            <div class="form-actions"><button class="btn btn--primary" type="submit" data-busy="Kaydediliyor">Durumu kaydet</button></div>
+            <p class="form__status" role="status" data-form-status></p>
+          </form>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+<script type="module" src="../public/assets/motion/motion.js"></script>
+</body>
+</html>

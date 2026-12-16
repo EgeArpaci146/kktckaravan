@@ -1,0 +1,113 @@
+{
+  "name": "KKTC Karavan",
+  "region": "Kuzey Kıbrıs",
+  "district": null,
+  "street": null,
+  "phone": null,
+  "whatsapp": null,
+  "email": null,
+  "bank": null,
+  "hours": {
+    "assumed": true,
+    "rows": [
+      {
+        "days": "Pazartesi – Cumartesi",
+        "time": "09:00 – 18:00"
+      },
+      {
+        "days": "Pazar",
+        "time": "Kapalı"
+      }
+    ]
+  },
+  "delivery": {
+    "assumed": true,
+    "currency": "TRY",
+    "pickup_minor": 0,
+    "fees_minor": {
+      "Lefkoşa": 15000,
+      "Girne": 20000,
+      "Gazimağusa": 25000,
+      "Güzelyurt": 25000,
+      "İskele": 30000,
+      "Lefke": 30000
+    }
+  },
+  "catalog": {
+    "assumed": true
+  },
+  "photo_credits": [
+    {
+      "title": "Göl kıyısında, yeşil çimde duran beyaz çekme karavan; tentesi açık, arkada ormanlı tepeler",
+      "author": "photodailly",
+      "license": "Pexels Lisansı",
+      "url": "https://www.pexels.com/photo/scenic-lakeside-camping-with-caravan-in-nature-34160300/"
+    },
+    {
+      "title": "Çimde yan yana park etmiş çekme karavanlar",
+      "author": "Egor Komarov",
+      "license": "Pexels Lisansı",
+      "url": "https://www.pexels.com/photo/parked-camper-vans-13767212/"
+    },
+    {
+      "title": "Yandan görünüm: gri ve beyaz, tek dingilli kompakt çekme karavan",
+      "author": "Doğan Alpaslan Demir",
+      "license": "Pexels Lisansı",
+      "url": "https://www.pexels.com/photo/modern-camper-trailer-in-izmir-turkiye-39618726/"
+    },
+    {
+      "title": "Yandan görünüm: beyaz, tek dingilli orta boy çekme karavan",
+      "author": "Doğan Alpaslan Demir",
+      "license": "Pexels Lisansı",
+      "url": "https://www.pexels.com/photo/white-caravan-parked-on-izmir-street-40123326/"
+    },
+    {
+      "title": "Yandan görünüm: beyaz, uzun gövdeli çekme karavan; arkada mavi gökyüzü",
+      "author": "Timothy Huliselan",
+      "license": "Pexels Lisansı",
+      "url": "https://www.pexels.com/photo/modern-caravan-parked-beside-industrial-building-36444011/"
+    },
+    {
+      "title": "Römork arkasında destek ayağı, basamak ve stop lambası yakından",
+      "author": "Magda Ehlers",
+      "license": "Pexels Lisansı",
+      "url": "https://www.pexels.com/photo/trailer-hitch-and-jack-on-grassy-field-37517717/"
+    },
+    {
+      "title": "Karavan ocağı kibritle yakılıyor",
+      "author": "Thirdman",
+      "license": "Pexels Lisansı",
+      "url": "https://www.pexels.com/photo/a-person-holding-a-lighted-matchstick-6946069/"
+    },
+    {
+      "title": "Orman kenarındaki kamp alanında yan tentesi kurulu gri karavan",
+      "author": "Nisa Yurtsever",
+      "license": "Pexels Lisansı",
+      "url": "https://www.pexels.com/photo/cozy-campsite-with-caravan-in-forest-setting-31995029/"
+    },
+    {
+      "title": "Karavan içinde pencere önünde masa ve karşılıklı oturma köşesi",
+      "author": "Saliha Büyükkaya Gülhan",
+      "license": "Pexels Lisansı",
+      "url": "https://www.pexels.com/photo/cozy-rv-interior-with-modern-amenities-33816355/"
+    },
+    {
+      "title": "Deniz kıyısında, çam ağacının yanında duran beyaz çekme karavan",
+      "author": "hicret",
+      "license": "Pexels Lisansı",
+      "url": "https://www.pexels.com/photo/white-camper-near-trees-13610268/"
+    },
+    {
+      "title": "Karavan içinde pencere önünde yatak ve açık renk perdeler",
+      "author": "Zehra Aynacı",
+      "license": "Pexels Lisansı",
+      "url": "https://www.pexels.com/photo/a-bed-in-a-small-room-with-curtains-26976127/"
+    },
+    {
+      "title": "Deniz kıyısındaki çimde kapısı açık beyaz çekme karavan",
+      "author": "hicret",
+      "license": "Pexels Lisansı",
+      "url": "https://www.pexels.com/photo/white-camper-trailer-parked-on-a-camp-site-13610237/"
+    }
+  ]
+}

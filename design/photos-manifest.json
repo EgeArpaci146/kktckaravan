@@ -1,0 +1,415 @@
+{
+  "note": "Lead tarafından seçilen fotoğraflar. Kaynak: Pexels (Pexels Lisansı: ücretsiz ticari kullanım, atıf zorunlu değil). Hepsi stand-in: müşterinin karavanı, sahası ya da ürünü değildir. Dosyalar public/assets/img/kk-<key>-<genişlik>.webp. 'focus' = object-position önerisi (x% y%). \"crop\" = yuva oranına önceden kırpılmış sürüm (kk-<crop.key>-<genişlik>.webp): yuva bu oranı gösteriyorsa onu kullan; srcset genişlikleri o zaman gösterilen genişlikle bire bir eşleşir. Güncelleme: beş kare yenisiyle değiştirildi (replaced); anahtar adları dosya adlarını sabit tutmak için korundu (örn. \"parca-pencere\" artık römork çeki ayağı karesidir, pencere değil). Yeni anahtar: karavan-saha (yalnız 4:3 kırpım dosyaları, base yok).",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "photos": [
+    {
+      "key": "hero",
+      "widths": [
+        960,
+        1440,
+        1920,
+        2400
+      ],
+      "ratio": "3:2",
+      "size960": [
+        960,
+        640
+      ],
+      "extra": [
+        "kk-hero-780x975.webp (telefon için 4:5 kırpım)"
+      ],
+      "slot": "Ana sayfa hero (tam genişlik)",
+      "focus": "50% 62%",
+      "alt": "Göl kıyısında, yeşil çimde duran beyaz çekme karavan; tentesi açık, arkada ormanlı tepeler",
+      "author": "photodailly",
+      "page": "https://www.pexels.com/photo/scenic-lakeside-camping-with-caravan-in-nature-34160300/"
+    },
+    {
+      "key": "ziyaret",
+      "widths": [
+        480,
+        960,
+        1440
+      ],
+      "ratio": "25:16",
+      "size960": [
+        960,
+        614
+      ],
+      "slot": "#visit fotoğrafı (4:3 kırpılır)",
+      "focus": "50% 50%",
+      "alt": "Çimde yan yana park etmiş çekme karavanlar",
+      "author": "Egor Komarov",
+      "page": "https://www.pexels.com/photo/parked-camper-vans-13767212/",
+      "crop": {
+        "key": "ziyaret-4x3",
+        "ratio": "4:3",
+        "widths": [
+          480,
+          960,
+          1440,
+          1920
+        ],
+        "size960": [
+          960,
+          720
+        ]
+      },
+      "edited": "Karavanlardaki marka yazıları rötuşla kaldırıldı."
+    },
+    {
+      "key": "karavan-2",
+      "widths": [
+        480,
+        960,
+        1440,
+        1920
+      ],
+      "ratio": "3:2",
+      "size960": [
+        960,
+        640
+      ],
+      "slot": "2 yataklı karavan: kart (4:3) ve ayrıntı sayfası",
+      "focus": "50% 55%",
+      "alt": "Yandan görünüm: gri ve beyaz, tek dingilli kompakt çekme karavan",
+      "author": "Doğan Alpaslan Demir",
+      "page": "https://www.pexels.com/photo/modern-camper-trailer-in-izmir-turkiye-39618726/",
+      "edited": "Gövdedeki üretici amblemi rötuşla kaldırıldı.",
+      "crop": {
+        "key": "karavan-2-4x3",
+        "ratio": "4:3",
+        "widths": [
+          480,
+          960,
+          1440,
+          1920
+        ],
+        "size960": [
+          960,
+          720
+        ]
+      }
+    },
+    {
+      "key": "karavan-4",
+      "widths": [
+        480,
+        960,
+        1440,
+        1920
+      ],
+      "ratio": "~4:3",
+      "size960": [
+        960,
+        688
+      ],
+      "slot": "4 yataklı karavan: kart (4:3) ve ayrıntı sayfası",
+      "focus": "55% 55%",
+      "alt": "Yandan görünüm: beyaz, tek dingilli orta boy çekme karavan",
+      "author": "Doğan Alpaslan Demir",
+      "page": "https://www.pexels.com/photo/white-caravan-parked-on-izmir-street-40123326/",
+      "crop": {
+        "key": "karavan-4-4x3",
+        "ratio": "4:3",
+        "widths": [
+          480,
+          960,
+          1440,
+          1920
+        ],
+        "size960": [
+          960,
+          720
+        ]
+      }
+    },
+    {
+      "key": "karavan-6",
+      "widths": [
+        480,
+        960,
+        1440,
+        1920
+      ],
+      "ratio": "4:3",
+      "size960": [
+        960,
+        720
+      ],
+      "slot": "6 yataklı karavan: kart (4:3) ve ayrıntı sayfası",
+      "focus": "50% 60%",
+      "alt": "Yandan görünüm: beyaz, uzun gövdeli çekme karavan; arkada mavi gökyüzü",
+      "author": "Timothy Huliselan",
+      "page": "https://www.pexels.com/photo/modern-caravan-parked-beside-industrial-building-36444011/"
+    },
+    {
+      "key": "parca-pencere",
+      "widths": [
+        480,
+        960,
+        1440
+      ],
+      "ratio": "3:2",
+      "size960": [
+        960,
+        640
+      ],
+      "slot": "#parcalar uzun fotoğraf (4:5 kırpılır)",
+      "focus": "50% 50%",
+      "alt": "Römork arkasında destek ayağı, basamak ve stop lambası yakından",
+      "author": "Magda Ehlers",
+      "page": "https://www.pexels.com/photo/trailer-hitch-and-jack-on-grassy-field-37517717/",
+      "crop": {
+        "key": "parca-pencere-4x5",
+        "ratio": "4:5",
+        "widths": [
+          480,
+          960,
+          1280
+        ],
+        "size960": [
+          960,
+          1200
+        ]
+      }
+    },
+    {
+      "key": "parca-ocak",
+      "widths": [
+        480,
+        960,
+        1440
+      ],
+      "ratio": "3:2",
+      "size960": [
+        960,
+        640
+      ],
+      "slot": "#parcalar küçük fotoğraf (1:1 kırpılır)",
+      "focus": "55% 50%",
+      "alt": "Karavan ocağı kibritle yakılıyor",
+      "author": "Thirdman",
+      "page": "https://www.pexels.com/photo/a-person-holding-a-lighted-matchstick-6946069/",
+      "crop": {
+        "key": "parca-ocak-1x1",
+        "ratio": "1:1",
+        "widths": [
+          480,
+          960,
+          1440
+        ],
+        "size960": [
+          960,
+          960
+        ]
+      }
+    },
+    {
+      "key": "ada-veranda",
+      "widths": [
+        480,
+        960,
+        1440
+      ],
+      "ratio": "3:2",
+      "size960": [
+        960,
+        640
+      ],
+      "slot": "#ada trio, orta kare (1:1 kırpılır)",
+      "focus": "50% 50%",
+      "alt": "Orman kenarındaki kamp alanında yan tentesi kurulu gri karavan",
+      "author": "Nisa Yurtsever",
+      "page": "https://www.pexels.com/photo/cozy-campsite-with-caravan-in-forest-setting-31995029/",
+      "crop": {
+        "key": "ada-veranda-1x1",
+        "ratio": "1:1",
+        "widths": [
+          480,
+          960,
+          1440
+        ],
+        "size960": [
+          960,
+          960
+        ]
+      },
+      "edited": "Karavan ve tente üzerindeki marka yazıları rötuşla kaldırıldı."
+    },
+    {
+      "key": "ada-mutfak",
+      "widths": [
+        480,
+        960,
+        1440
+      ],
+      "ratio": "3:2",
+      "size960": [
+        960,
+        640
+      ],
+      "slot": "#ada trio, küçük kare (4:3 kırpılır); ayrıca 6 yataklı karavanın iç mekân karesi",
+      "focus": "50% 50%",
+      "alt": "Karavan içinde pencere önünde masa ve karşılıklı oturma köşesi",
+      "author": "Saliha Büyükkaya Gülhan",
+      "page": "https://www.pexels.com/photo/cozy-rv-interior-with-modern-amenities-33816355/",
+      "crop": {
+        "key": "ada-mutfak-4x3",
+        "ratio": "4:3",
+        "widths": [
+          480,
+          960,
+          1440,
+          1920
+        ],
+        "size960": [
+          960,
+          720
+        ]
+      },
+      "edited": "Pencere çerçevesindeki etiket, televizyon çerçevesindeki marka yazısı ve pencere camındaki üretici damgası rötuşla kaldırıldı."
+    },
+    {
+      "key": "kapanis",
+      "widths": [
+        480,
+        960,
+        1440,
+        1920
+      ],
+      "ratio": "3:2",
+      "size960": [
+        960,
+        640
+      ],
+      "slot": "Kapanış fotoğrafı (1:1 ya da şerit)",
+      "focus": "50% 50%",
+      "alt": "Deniz kıyısında, çam ağacının yanında duran beyaz çekme karavan",
+      "author": "hicret",
+      "page": "https://www.pexels.com/photo/white-camper-near-trees-13610268/",
+      "crop": {
+        "key": "kapanis-1x1",
+        "ratio": "1:1",
+        "widths": [
+          480,
+          960,
+          1440
+        ],
+        "size960": [
+          960,
+          960
+        ]
+      },
+      "edited": "Gövdedeki marka yazısı ve plaka rötuşla kaldırıldı."
+    },
+    {
+      "key": "ic-yatak",
+      "widths": [
+        480,
+        960
+      ],
+      "ratio": "2:3",
+      "size960": [
+        960,
+        1440
+      ],
+      "slot": "#ada trio, büyük kare (4:5, kırpılmış sürüm); ayrıca 2 yataklı karavanın iç mekân karesi (ayrıntı sayfası)",
+      "focus": "50% 50%",
+      "alt": "Karavan içinde pencere önünde yatak ve açık renk perdeler",
+      "author": "Zehra Aynacı",
+      "page": "https://www.pexels.com/photo/a-bed-in-a-small-room-with-curtains-26976127/",
+      "crop": {
+        "key": "ic-yatak-4x5",
+        "ratio": "4:5",
+        "widths": [
+          480,
+          960,
+          1280
+        ],
+        "size960": [
+          960,
+          1200
+        ]
+      }
+    },
+    {
+      "key": "karavan-saha",
+      "widths": [
+        480,
+        960,
+        1440,
+        1920
+      ],
+      "ratio": "4:3",
+      "size960": [
+        960,
+        720
+      ],
+      "noBase": true,
+      "slot": "/karavanlar bandı",
+      "focus": "50% 50%",
+      "alt": "Deniz kıyısındaki çimde kapısı açık beyaz çekme karavan",
+      "author": "hicret",
+      "page": "https://www.pexels.com/photo/white-camper-trailer-parked-on-a-camp-site-13610237/",
+      "edited": "Gövdedeki marka yazısı ve plaka rötuşla kaldırıldı.",
+      "crop": {
+        "key": "karavan-saha-4x3",
+        "ratio": "4:3",
+        "widths": [
+          480,
+          960,
+          1440,
+          1920
+        ],
+        "size960": [
+          960,
+          720
+        ]
+      }
+    }
+  ],
+  "removed": [
+    {
+      "key": "ada-karavan",
+      "reason": "not used on any page"
+    },
+    {
+      "key": "veranda-gece",
+      "reason": "not used on any page"
+    }
+  ],
+  "replaced": [
+    {
+      "key": "ziyaret",
+      "old_page": "https://www.pexels.com/photo/modern-camper-caravan-parked-in-izmir-40123328/",
+      "old_author": "Doğan Alpaslan Demir",
+      "reason": "dated look; replaced after the Opus design review; also the same caravan as the 4-berth product"
+    },
+    {
+      "key": "parca-pencere",
+      "old_page": "https://www.pexels.com/photo/glass-window-of-a-campervan-8295253/",
+      "old_author": "Marie Martin",
+      "reason": "dated look; replaced after the Opus design review"
+    },
+    {
+      "key": "ada-veranda",
+      "old_page": "https://www.pexels.com/photo/table-and-chairs-on-a-wooden-deck-near-a-camper-van-7163689/",
+      "old_author": "Matheus Bertelli",
+      "reason": "dated look; replaced after the Opus design review"
+    },
+    {
+      "key": "ada-mutfak",
+      "old_page": "https://www.pexels.com/photo/furniture-in-rv-7163683/",
+      "old_author": "Matheus Bertelli",
+      "reason": "dated look; replaced after the Opus design review"
+    },
+    {
+      "key": "kapanis",
+      "old_page": "https://www.pexels.com/photo/camper-parked-on-a-hill-at-sunset-7163672/",
+      "old_author": "Matheus Bertelli",
+      "reason": "dated look; replaced after the Opus design review"
+    }
+  ]
+}

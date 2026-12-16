@@ -1,0 +1,10 @@
+# yerel veri, test hesabi ve parolasi
+data/
+*.db
+*.db-*
+.env
+# denetim ve calisma dosyalari
+.taste-skill/
+.omc/
+shots/
+node_modules/

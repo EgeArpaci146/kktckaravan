@@ -1,0 +1,14 @@
+{
+  "name": "kktckaravan",
+  "version": "1.0.0",
+  "description": "KKTC Karavan: karavan vitrini ve karavan parçası mağazası (bağımlılıksız Node.js)",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node scripts/seed.js",
+    "create-admin": "node scripts/create-admin.js",
+    "test": "node --test test/"
+  }
+}
